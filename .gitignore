@@ -1,0 +1,13 @@
+.env
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+# raw downloads are large; they are shared through the Drive folder instead
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/istat/
+data/raw/istat/*
+data/processed/*
+!data/processed/.gitkeep
+# small file the other notebooks need: shared through git
+!data/processed/cities_selected.csv

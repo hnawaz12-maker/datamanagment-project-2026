@@ -1,0 +1,47 @@
+services:
+  mongo:
+    image: mongo:8
+    container_name: weather_mongo
+    restart: unless-stopped
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${MONGO_USER}
+      MONGO_INITDB_ROOT_PASSWORD: ${MONGO_PASSWORD}
+    ports:
+      - "27018:27017"   # host port 27018 avoids clashes with a local MongoDB
+    volumes:
+      - mongo_data:/data/db
+
+  mysql:
+    image: mysql:8.0
+    container_name: weather_mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD}
+      MYSQL_DATABASE: ${MYSQL_DATABASE}
+      MYSQL_USER: ${MYSQL_USER}
+      MYSQL_PASSWORD: ${MYSQL_PASSWORD}
+    ports:
+      - "3307:3306"     # host port 3307 avoids clashes with a local MySQL
+    volumes:
+      - mysql_data:/var/lib/mysql
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+
+  jupyter:
+    build: .
+    container_name: weather_jupyter
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      MONGO_HOST: mongo
+      MYSQL_HOST: mysql
+    ports:
+      - "8889:8888"     # 8889: the course lab Jupyter already uses 8888
+    volumes:
+      - ./:/home/jovyan/work
+    depends_on:
+      - mongo
+      - mysql
+
+volumes:
+  mongo_data:
+  mysql_data:

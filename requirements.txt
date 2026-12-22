@@ -1,0 +1,12 @@
+requests>=2.32
+beautifulsoup4>=4.12
+lxml>=5.0
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+openpyxl>=3.1
+pymongo>=4.8
+SQLAlchemy>=2.0
+PyMySQL>=1.1
+cryptography>=42
+meteostat==1.6.8

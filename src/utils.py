@@ -38,7 +38,12 @@ def clean_city_name(name):
 
 
 def name_parts(name):
-    """Bilingual names: 'Bolzano-Bozen' -> ['Bolzano-Bozen', 'Bolzano', 'Bozen']."""
+    """Bilingual names, so each language can be searched on its own:
+    'Bolzano-Bozen' -> ['Bolzano-Bozen', 'Bolzano', 'Bozen']
+
+    Only '-' and '/' are split. Wikipedia's 'English (Italian)' form, e.g. 'Padua (Padova)',
+    is kept whole; notebook 03 recovers the regional capitals by their Italian name.
+    """
     parts = [p.strip() for p in re.split(r"[-/]", name) if p.strip()]
     return [name] + parts if len(parts) > 1 else [name]
 

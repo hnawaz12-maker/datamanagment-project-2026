@@ -1,0 +1,91 @@
+istat_code,name,name_en,region,population,latitude,longitude,altitude_m,is_coastal,is_capital,geo_method
+082053,Palermo,Palermo,Sicilia,628693.0,38.1166,13.3636,27.0,1.0,True,auto
+037006,Bologna,Bologna,Emilia-Romagna,390151.0,44.49381,11.33875,74.0,0.0,True,auto
+072006,Bari,Bari,Puglia,315831.0,41.12066,16.86982,17.0,1.0,True,auto
+032006,Trieste,Trieste,Friuli-Venezia Giulia,198388.0,45.64953,13.77678,16.0,1.0,True,auto
+054039,Perugia,Perugia,Umbria,162050.0,43.1122,12.38878,484.0,0.0,True,auto
+118006,Cagliari,Cagliari,Sardegna,146692.0,39.23054,9.11917,10.0,1.0,True,auto
+022205,Trento,Trento,Trentino-Alto Adige,118640.0,46.06787,11.12108,205.0,0.0,True,auto
+042002,Ancona,Ancona,Marche,99533.0,43.60717,13.5103,38.0,1.0,True,auto
+079023,Catanzaro,Catanzaro,Calabria,83313.0,38.88247,16.60086,325.0,1.0,True,auto
+066049,L'Aquila,L’Aquila,Abruzzo,70425.0,42.35055,13.39954,722.0,0.0,True,auto
+076063,Potenza,Potenza,Basilicata,63864.0,40.64175,15.80794,827.0,0.0,True,auto
+007003,Aosta,Aosta,Valle d'Aosta,35261.0,45.73764,7.31722,587.0,0.0,True,auto
+063049,Napoli,Napoli,Campania,909048.0,40.85216,14.26811,42.0,1.0,True,auto
+058091,Roma,Roma,Lazio,2318895.0,41.89193,12.51133,43.0,1.0,True,auto
+010025,Genova,Genova,Liguria,580097.0,44.40478,8.94439,34.0,1.0,True,auto
+015146,Milano,Milano,Lombardia,1371498.0,45.46427,9.18951,138.0,0.0,True,auto
+070006,Campobasso,Campobasso,Molise,49230.0,41.55947,14.66737,708.0,0.0,True,auto
+001272,Torino,Torino,Piemonte,847287.0,45.07049,7.68682,258.0,0.0,True,auto
+048017,Firenze,Firenze,Toscana,367150.0,43.77925,11.24626,64.0,0.0,True,auto
+027042,Venezia,Venezia,Veneto,51298.0,45.43713,12.33265,11.0,1.0,True,auto
+087015,Catania,Catania,Sicilia,298054.0,37.49223,15.07041,19.0,1.0,False,auto
+023091,Verona,Verona,Veneto,255039.0,45.43854,10.9938,64.0,0.0,False,auto
+083048,Messina,Messina,Sicilia,217033.0,38.19394,15.55256,12.0,1.0,False,auto
+017029,Brescia,Brescia,Lombardia,199853.0,45.53558,10.21472,161.0,0.0,False,auto
+034027,Parma,Parma,Emilia-Romagna,198693.0,44.79935,10.32618,70.0,0.0,False,auto
+073027,Taranto,Taranto,Puglia,186011.0,40.46438,17.24707,13.0,1.0,False,auto
+036023,Modena,Modena,Emilia-Romagna,184074.0,44.64783,10.92539,47.0,0.0,False,auto
+039014,Ravenna,Ravenna,Emilia-Romagna,156340.0,44.41344,12.20121,14.0,1.0,False,auto
+049009,Livorno,Livorno,Toscana,153154.0,43.54427,10.32615,17.0,1.0,False,auto
+099014,Rimini,Rimini,Emilia-Romagna,150333.0,44.05755,12.56528,9.0,1.0,False,auto
+071024,Foggia,Foggia,Puglia,145198.0,41.45845,15.55188,79.0,0.0,False,auto
+038008,Ferrara,Ferrara,Emilia-Romagna,129081.0,44.83804,11.62057,13.0,0.0,False,auto
+059011,Latina,Latina,Lazio,127796.0,41.46614,12.9043,27.0,1.0,False,auto
+065116,Salerno,Salerno,Campania,126000.0,40.67545,14.79328,10.0,1.0,False,auto
+112050,Sassari,Sassari,Sardegna,120510.0,40.72586,8.55552,207.0,1.0,False,auto
+016024,Bergamo,Bergamo,Lombardia,120389.0,45.69601,9.66721,262.0,0.0,False,auto
+068028,Pescara,Pescara,Abruzzo,118313.0,42.4584,14.20283,11.0,1.0,False,auto
+024116,Vicenza,Vicenza,Veneto,110468.0,45.54672,11.5475,56.0,0.0,False,auto
+021008,Bolzano/Bozen,Bolzano-Bozen,Trentino-Alto Adige,106568.0,46.49067,11.33982,279.0,0.0,False,auto
+055032,Terni,Terni,Umbria,106310.0,42.56335,12.64329,134.0,0.0,False,auto
+033032,Piacenza,Piacenza,Emilia-Romagna,103406.0,45.05242,9.69342,68.0,0.0,False,auto
+003106,Novara,Novara,Piemonte,102231.0,45.44694,8.62118,170.0,0.0,False,auto
+030129,Udine,Udine,Friuli-Venezia Giulia,98279.0,46.0693,13.23715,121.0,0.0,False,auto
+110001,Andria,Andria,Puglia,96750.0,41.23117,16.29797,160.0,0.0,False,auto
+051002,Arezzo,Arezzo,Toscana,96479.0,43.46276,11.88068,297.0,0.0,False,auto
+040007,Cesena,Cesena,Emilia-Romagna,95730.0,44.1391,12.24315,58.0,0.0,False,auto
+041044,Pesaro,Pesaro,Marche,95266.0,43.90921,12.9164,20.0,1.0,False,auto
+075035,Lecce,Lecce,Puglia,94187.0,40.35481,18.17244,52.0,1.0,False,auto
+011015,La Spezia,La Spezia,Liguria,92706.0,44.103,9.82375,9.0,1.0,False,auto
+006003,Alessandria,Alessandria,Piemonte,92522.0,44.90924,8.61007,101.0,0.0,False,auto
+046017,Lucca,Lucca,Toscana,89002.0,43.84369,10.50447,26.0,0.0,False,auto
+047014,Pistoia,Pistoia,Toscana,88889.0,43.93064,10.92365,78.0,0.0,False,auto
+026086,Treviso,Treviso,Veneto,85652.0,45.66673,12.2416,19.0,0.0,False,auto
+012026,Busto Arsizio,Busto Arsizio,Lombardia,84005.0,45.61128,8.84914,232.0,0.0,False,auto
+013075,Como,Como,Lombardia,83135.0,45.80819,9.0832,213.0,0.0,False,auto
+058120,Fiumicino,Fiumicino,Lazio,82829.0,41.77093,12.23662,2.0,1.0,False,auto
+074001,Brindisi,Brindisi,Puglia,81723.0,40.63215,17.93607,16.0,1.0,False,auto
+053011,Grosseto,Grosseto,Toscana,81264.0,42.76296,11.10941,19.0,1.0,False,auto
+081011,Marsala,Marsala,Sicilia,79571.0,37.7992,12.4367,16.0,1.0,False,auto
+059001,Aprilia,Aprilia,Lazio,74586.0,41.59452,12.65419,81.0,0.0,False,auto
+078157,Corigliano-Rossano,Corigliano-Rossano,Calabria,74332.0,39.62713,16.51368,155.0,1.0,False,auto
+088009,Ragusa,Ragusa,Sicilia,73878.0,36.92574,14.72443,495.0,1.0,False,auto
+005005,Asti,Asti,Piemonte,73440.0,44.90162,8.20751,131.0,0.0,False,auto
+061022,Caserta,Caserta,Campania,72793.0,41.07262,14.33231,81.0,0.0,False,auto
+018110,Pavia,Pavia,Lombardia,71610.0,45.19205,9.15917,88.0,0.0,False,auto
+019036,Cremona,Cremona,Lombardia,70922.0,45.13325,10.02129,61.0,0.0,False,auto
+085007,Gela,Gela,Sicilia,70451.0,37.07381,14.24038,38.0,1.0,False,auto
+072004,Altamura,Altamura,Puglia,70163.0,40.82664,16.54952,471.0,0.0,False,auto
+037032,Imola,Imola,Emilia-Romagna,69403.0,44.35916,11.7132,55.0,0.0,False,auto
+079160,Lamezia Terme,Lamezia Terme,Calabria,67269.0,38.96255,16.30938,143.0,1.0,False,auto
+056059,Viterbo,Viterbo,Lazio,66393.0,42.41937,12.1056,330.0,0.0,False,auto
+045010,Massa,Massa,Toscana,65814.0,44.03541,10.13927,66.0,1.0,False,auto
+078045,Cosenza,Cosenza,Calabria,63240.0,39.2989,16.25307,241.0,0.0,False,auto
+113017,Olbia,Olbia,Sardegna,61681.0,40.92337,9.49802,6.0,1.0,False,auto
+009056,Savona,Savona,Liguria,58581.0,44.30905,8.47715,14.0,1.0,False,auto
+101010,Crotone,Crotone,Calabria,58372.0,39.08077,17.12764,13.0,1.0,False,auto
+085004,Caltanissetta,Caltanissetta,Sicilia,58182.0,37.49025,14.06216,580.0,0.0,False,auto
+071020,Cerignola,Cerignola,Puglia,56900.0,41.26523,15.89559,122.0,0.0,False,auto
+004078,Cuneo,Cuneo,Piemonte,55751.0,44.39071,7.54828,545.0,0.0,False,auto
+062008,Benevento,Benevento,Campania,55712.0,41.1307,14.77816,146.0,0.0,False,auto
+054018,Foligno,Foligno,Umbria,55303.0,42.95488,12.70268,245.0,0.0,False,auto
+084001,Agrigento,Agrigento,Sicilia,55252.0,37.31065,13.57661,277.0,1.0,False,auto
+058104,Tivoli,Tivoli,Lazio,55115.0,41.95952,12.8016,244.0,0.0,False,auto
+081021,Trapani,Trapani,Sicilia,54949.0,38.0176,12.53617,12.0,1.0,False,auto
+071029,Manfredonia,Manfredonia,Puglia,53391.0,41.63065,15.91876,6.0,1.0,False,auto
+008055,Sanremo,Sanremo,Liguria,53059.0,43.81725,7.7772,36.0,1.0,False,auto
+052032,Siena,Siena,Toscana,52990.0,43.31822,11.33064,333.0,0.0,False,auto
+093033,Pordenone,Pordenone,Friuli-Venezia Giulia,52314.0,45.95689,12.66051,25.0,0.0,False,auto
+067041,Teramo,Teramo,Abruzzo,51600.0,42.66123,13.69901,274.0,0.0,False,auto
+058032,Civitavecchia,Civitavecchia,Lazio,51582.0,42.09325,11.79674,24.0,1.0,False,auto
